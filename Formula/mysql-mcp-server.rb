@@ -5,21 +5,21 @@
 class MysqlMcpServer < Formula
   desc "MySQL MCP Server - Model Context Protocol server for MySQL databases"
   homepage "https://github.com/askdba/mysql-mcp-server"
-  version "1.8.0"
+  version "1.9.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/askdba/mysql-mcp-server/releases/download/v1.8.0/mysql-mcp-server_1.8.0_darwin_amd64.tar.gz"
-      sha256 "7b723956216b0ef389600685e7bf5d90b8a12d6cc9a44bd62742385c16aa8961"
+      url "https://github.com/askdba/mysql-mcp-server/releases/download/v1.9.0/mysql-mcp-server_1.9.0_darwin_amd64.tar.gz"
+      sha256 "e1824ec5a005b44d8403c41463c5b87ad5a7c568de7792f48b994ec886712e47"
 
       define_method(:install) do
         bin.install "mysql-mcp-server"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/askdba/mysql-mcp-server/releases/download/v1.8.0/mysql-mcp-server_1.8.0_darwin_arm64.tar.gz"
-      sha256 "26d31e5e15252536297f43fc87ed4af1ec12ced51aef3bd7312a56ee03b4460c"
+      url "https://github.com/askdba/mysql-mcp-server/releases/download/v1.9.0/mysql-mcp-server_1.9.0_darwin_arm64.tar.gz"
+      sha256 "938431587983a7dfe6f2b79e57b5bdc7eb5dbf5ddc95c52651065b104f802c98"
 
       define_method(:install) do
         bin.install "mysql-mcp-server"
@@ -29,15 +29,15 @@ class MysqlMcpServer < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/askdba/mysql-mcp-server/releases/download/v1.8.0/mysql-mcp-server_1.8.0_linux_amd64.tar.gz"
-      sha256 "3f7b109e9eed3e3e5cb42e4b0ca385b305b431f7a7b6ed255179aacad2d5d6a0"
+      url "https://github.com/askdba/mysql-mcp-server/releases/download/v1.9.0/mysql-mcp-server_1.9.0_linux_amd64.tar.gz"
+      sha256 "73c133f393a4fa438e4c713b43fbaeaee00da7d7aa155c3c11ba94ba1449307c"
       define_method(:install) do
         bin.install "mysql-mcp-server"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/askdba/mysql-mcp-server/releases/download/v1.8.0/mysql-mcp-server_1.8.0_linux_arm64.tar.gz"
-      sha256 "bf694ad82d15fbcd52e7bbb5111e4f3b54be4a45f8226935a0afc220416a0f3b"
+      url "https://github.com/askdba/mysql-mcp-server/releases/download/v1.9.0/mysql-mcp-server_1.9.0_linux_arm64.tar.gz"
+      sha256 "18a4fd6a8438b5607d990f6ac93d8b346ef9a9a5f24934464e004b466fef4670"
       define_method(:install) do
         bin.install "mysql-mcp-server"
       end
